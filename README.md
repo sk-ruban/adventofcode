@@ -13,11 +13,11 @@ Welcome to my repository of solutions for the Advent of Code (AoC), an annual ev
 - `/2019` - 10 ⭐ Rust 🦀
 - `/2015` - 44 ⭐ Python 🐍
 
-## 2025 Overview
+## 2026 Overview
 
 | Day | Name                                                   | Stars |
 | --- |--------------------------------------------------------|-------|
-| 01  | [Secret Entrance](https://adventofcode.com/2026/day/1)     | ⭐ ⭐   |
+| 01  | [Dusty Shed](https://adventofcode.com/2026/day/1)     | ⭐ ⭐   |
 
 ## 2025 Overview
 
